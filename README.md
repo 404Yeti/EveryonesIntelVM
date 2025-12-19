@@ -139,3 +139,5 @@ The VM image is hosted externally due to size.
 https://sourceforge.net/projects/everyones-intel/files/everyones-intel-release.ova/download
 
 SHA256 checksums are provided for verification.
+0724FE62B31C4EC4333C8872DC3311AB28EFDAB0795183759B402E2818D8B37A
+
