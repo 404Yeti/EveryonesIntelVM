@@ -1,0 +1,30 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs, temp, state
+logs/
+tmp/
+state/
+*.log
+
+# VirtualBox / VM artifacts (never commit)
+*.ova
+*.ovf
+*.vdi
+*.vmdk
+*.vbox
+*.vbox-prev
+Snapshots/
+Logs/
+
+# Secrets (just in case)
+.env
+*.pem
+*.key
+*token*
+*password*
