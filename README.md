@@ -12,6 +12,9 @@ No locked-in workflows.
 
 This VM stays thin, quiet, and adaptable.
 
+<img width="1736" height="887" alt="image" src="https://github.com/user-attachments/assets/014deba9-82dd-4aa2-b3a6-c6392fa5996d" />
+
+
 🎯 Mission Profile
 
 Everyone’s Intel is built for:
@@ -131,6 +134,7 @@ Only pack-owned tools are removed.
 Shared tools remain intact.
 
 🖥️ Getting Started
+
 1️⃣ Download the VM
 
 The VM image is hosted externally due to size.
@@ -140,4 +144,5 @@ https://sourceforge.net/projects/everyones-intel/files/everyones-intel-release.o
 
 SHA256 checksums are provided for verification.
 0724FE62B31C4EC4333C8872DC3311AB28EFDAB0795183759B402E2818D8B37A
+
 
