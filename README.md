@@ -15,23 +15,24 @@ This VM stays thin, quiet, and adaptable.
 <img width="1736" height="887" alt="image" src="https://github.com/user-attachments/assets/014deba9-82dd-4aa2-b3a6-c6392fa5996d" />
 
 
-🎯 Mission Profile
+Mission Profile
+
 
 Everyone’s Intel is built for:
 
-🔍 OSINT investigations
+OSINT investigations
 
-🛡️ OPSEC & privacy hygiene
+OPSEC & privacy hygiene
 
-🧪 Malware analysis
+Malware analysis
 
-🧬 Digital forensics
+Digital forensics
 
-🎓 Training, labs, and research
+Training, labs, and research
 
 Whether you’re a student, analyst, investigator, or hobbyist — this VM adapts to your mission.
 
-🧠 Core Philosophy
+Core Philosophy
 
 Tools are loadouts, not baggage.
 
@@ -46,11 +47,11 @@ Shared dependencies handled automatically
 You decide the flavor.
 You decide when to switch.
 
-🧰 Modular Tool Packs
+Modular Tool Packs
 
 Each pack installs only what belongs to that discipline.
 
-🔐 OPSEC Pack
+OPSEC Pack
 
 Privacy, system hygiene, and defensive posture.
 
@@ -68,7 +69,7 @@ MAC address control
 
 System auditing
 
-🌐 OSINT Pack
+OSINT Pack
 
 Collection and investigation tooling.
 
@@ -84,7 +85,7 @@ Holehe
 
 Supporting utilities and configs
 
-🧪 Malware Analysis Pack
+Malware Analysis Pack
 
 Static and triage-focused analysis.
 
@@ -102,7 +103,7 @@ File identification & hashing
 
 Safe triage helpers (no auto-execution)
 
-🧬 Digital Forensics Pack
+Digital Forensics Pack
 
 Disk, memory, and network analysis.
 
@@ -118,7 +119,7 @@ Foremost
 
 Wireshark / tshark
 
-🔄 Switching Flavors (Recommended Workflow)
+Switching Flavors (Recommended Workflow)
 
 Best practice is to run one main pack at a time.
 
@@ -133,16 +134,16 @@ Continue work
 Only pack-owned tools are removed.
 Shared tools remain intact.
 
-🖥️ Getting Started
+Getting Started
 
-1️⃣ Download the VM
+Download the VM
 
 The VM image is hosted externally due to size.
 
-👉 Download (v1.0.0):
-https://sourceforge.net/projects/everyones-intel/files/everyones-intel-release.ova/download
+👉 [Download (v1.0.0):](https://sourceforge.net/projects/everyones-intel/files/everyones-intel-release.ova/download)
 
 SHA256 checksums are provided for verification.
-0724FE62B31C4EC4333C8872DC3311AB28EFDAB0795183759B402E2818D8B37A
+```0724FE62B31C4EC4333C8872DC3311AB28EFDAB0795183759B402E2818D8B37A```
+
 
 
